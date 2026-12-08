@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Location-Cottbus%2C%20Germany-2ea44f?style=for-the-badge" alt="Location">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=5eead4" alt="Connect on LinkedIn"></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Say_hello-0f172a?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Send me an email"></a>
+  <a href="https://github.com/gulzarhussain110?tab=repositories"><img src="https://img.shields.io/badge/Projects-See_my_work-0f172a?style=for-the-badge&logo=github&logoColor=5eead4" alt="See my projects"></a>
+  <img src="https://img.shields.io/badge/Based_in-Cottbus,_Germany-0f172a?style=for-the-badge&logo=googlemaps&logoColor=5eead4" alt="Based in Cottbus, Germany">
 </p>
 
 ## 👋 About me
