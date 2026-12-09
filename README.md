@@ -20,30 +20,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/gulzarhussain110/PROJECT-1-REPO">Project 1 Name</a></h3>
-      <p>One or two sentences: what problem it solves and what result you got (e.g. "Predicts X with 87% accuracy").</p>
+      <h3>📈 <a href="https://github.com/gulzarhussain110/PROJECT-1-REPO">SMS Spam Detection</a></h3>
+      <p>Built an NLP pipeline (text cleaning, stop-word removal, bag-of-words + TF-IDF) to classify messages as spam or ham
+Compared Logistic Regression, Naive Bayes, SVM and Random Forest on 1,115 test messages. Best model (SVM): 97.8% accuracy, 0.98 spam precision</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
     </td>
     <td width="50%" valign="top">
-      <h3>🗄️ <a href="https://github.com/gulzarhussain110/PROJECT-2-REPO">Project 2 Name</a></h3>
-      <p>One or two sentences: what problem it solves and what result you got.</p>
+      <h3>🗄️ <a href="https://github.com/gulzarhussain110/PROJECT-2-REPO">Loan Approval Preduction</a></h3>
+      <p>Cleaned and explored the data with Spark DataFrames and Spark SQL Built a Spark ML pipeline (StringIndexer, One-Hot Encoding, VectorAssembler) Random Forest reached AUC 0.80, beating Logistic Regression (0.78)</p>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white">
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/gulzarhussain110/PROJECT-3-REPO">Project 3 Name</a></h3>
-      <p>One or two sentences: what problem it solves and what result you got.</p>
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/gulzarhussain110/PROJECT-4-REPO">Project 4 Name</a></h3>
-      <p>One or two sentences: what problem it solves and what result you got.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-    </td>
   </tr>
 </table>
 
